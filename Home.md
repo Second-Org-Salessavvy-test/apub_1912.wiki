@@ -1,0 +1,2 @@
+Welcome to the apub_1912 wiki!
+n a bustling city, a stray cat named Whiskers roamed the streets. One rainy night, Whiskers found shelter under a kind baker's awning. The baker noticed the cat and offered it some warm milk. Grateful, Whiskers returned every day, becoming the bakery's unofficial mascot. The customers loved Whiskers, and the bakery flourished with joy and warmth.
